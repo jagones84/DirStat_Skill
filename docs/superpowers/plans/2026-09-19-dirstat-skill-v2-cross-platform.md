@@ -637,12 +637,12 @@ Expected: same output bundle as Step 2
 
 - [ ] **Step 4: Run Linux helper verification on DGX**
 
-Run: `ssh dgx bash /home/jagones/Repositories/DirStat_Skill/scripts/linux/prepare_linux_scripts.sh`
+Run: `ssh dgx bash /home/jagones/Repositories/MyRepos/DirStat_Skill/scripts/linux/prepare_linux_scripts.sh`
 Expected: `prepared_linux_scripts=yes`
 
 - [ ] **Step 5: Run Linux audit verification on DGX**
 
-Run: `ssh dgx /home/jagones/Repositories/DirStat_Skill/scripts/linux/run_audit.sh`
+Run: `ssh dgx /home/jagones/Repositories/MyRepos/DirStat_Skill/scripts/linux/run_audit.sh`
 Expected: a new dated output folder plus compact report bundle
 
 - [ ] **Step 6: Update README and SKILL with real verified commands and paths**

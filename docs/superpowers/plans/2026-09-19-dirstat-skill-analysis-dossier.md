@@ -324,8 +324,8 @@ Expected: push succeeds
 
 - [ ] **Step 3: Verify OpenClaw symlink alignment**
 
-Run: `ssh dgx "bash /home/jagones/Repositories/trash/check_openclaw_dirstat_link.sh"`
+Run: `ssh dgx "bash /home/jagones/Repositories/_workspace/trash/check_openclaw_dirstat_link.sh"`
 Expected:
 - `ACTIVE_IS_SYMLINK=yes`
 - `WORKSPACE_IS_SYMLINK=yes`
-- final resolved path is `/home/jagones/Repositories/DirStat_Skill/skills/DirStat_Skill`
+- final resolved path is `/home/jagones/Repositories/MyRepos/DirStat_Skill/skills/DirStat_Skill`

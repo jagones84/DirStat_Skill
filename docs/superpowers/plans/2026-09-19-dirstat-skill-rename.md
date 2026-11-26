@@ -196,13 +196,13 @@ git commit -m "fix: hard-fail invalid runtime and path combinations"
 - [ ] **Step 1: Update helper scripts to the new `DirStat_Skill` path**
 
 ```bash
-/home/jagones/Repositories/DirStat_Skill/skills/DirStat_Skill
+/home/jagones/Repositories/MyRepos/DirStat_Skill/skills/DirStat_Skill
 ```
 
 - [ ] **Step 2: Update OpenClaw symlink targets**
 
 ```bash
-/home/jagones/.openclaw/workspace/skills/DirStat_Skill -> /home/jagones/Repositories/DirStat_Skill/skills/DirStat_Skill
+/home/jagones/.openclaw/workspace/skills/DirStat_Skill -> /home/jagones/Repositories/MyRepos/DirStat_Skill/skills/DirStat_Skill
 /home/jagones/.openclaw/skills/DirStat_Skill -> /home/jagones/.openclaw/workspace/skills/DirStat_Skill
 ```
 
